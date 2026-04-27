@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Lionel Messi",
+    "image": "messi.jpg",
+    "wiki_filename": "Lionel-Messi-Argentina-2022-FIFA-World-Cup_(cropped).jpg",
+    "options": ["Lionel Messi", "Diego Maradona", "Sergio Agüero", "Paulo Dybala"]
+  },
+  {
+    "id": 2,
+    "name": "Cristiano Ronaldo",
+    "image": "ronaldo.jpg",
+    "wiki_filename": "Cristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis,_September_2023_(cropped).jpg",
+    "options": ["Lionel Messi", "Cristiano Ronaldo", "Luis Figo", "João Félix"]
+  },
+  {
+    "id": 3,
+    "name": "Kylian Mbappé",
+    "image": "mbappe.jpg",
+    "wiki_filename": "2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank–129_(cropped).jpg",
+    "options": ["Kylian Mbappé", "Thierry Henry", "Ousmane Dembélé", "Kingsley Coman"]
+  },
+  {
+    "id": 4,
+    "name": "Erling Haaland",
+    "image": "haaland.jpg",
+    "wiki_filename": "Erling_Haaland_2023_(cropped).jpg",
+    "options": ["Martin Ødegaard", "Robert Lewandowski", "Erling Haaland", "Harry Kane"]
+  },
+  {
+    "id": 5,
+    "name": "Neymar Jr",
+    "image": "neymar.jpg",
+    "wiki_filename": "Neymar_Jr._with_Al_Hilal,_3_October_2023_-_03_(cropped).jpg",
+    "options": ["Neymar Jr", "Vinícius Jr", "Ronaldinho", "Richarlison"]
+  },
+  {
+    "id": 6,
+    "name": "Kevin De Bruyne",
+    "image": "debruyne.jpg",
+    "wiki_filename": "Kevin_De_Bruyne_201807091.jpg",
+    "options": ["Kevin De Bruyne", "Luka Modrić", "Toni Kroos", "Eden Hazard"]
+  },
+  {
+    "id": 7,
+    "name": "Mohamed Salah",
+    "image": "salah.jpg",
+    "wiki_filename": "Mohamed_Salah_2018.jpg",
+    "options": ["Riyad Mahrez", "Hakim Ziyech", "Mohamed Salah", "Sadio Mané"]
+  },
+  {
+    "id": 8,
+    "name": "Vinícius Jr",
+    "image": "vinicius.jpg",
+    "wiki_filename": "Vinicius_Jr_2021.jpg",
+    "options": ["Rodrygo", "Vinícius Jr", "Neymar Jr", "Antony"]
+  },
+  {
+    "id": 9,
+    "name": "Jude Bellingham",
+    "image": "bellingham.jpg",
+    "wiki_filename": "Jude_Bellingham_2023.jpg",
+    "options": ["Declan Rice", "Phil Foden", "Jude Bellingham", "Mason Mount"]
+  },
+  {
+    "id": 10,
+    "name": "Robert Lewandowski",
+    "image": "lewandowski.jpg",
+    "wiki_filename": "Robert_Lewandowski,_FC_Bayern_München_(MIK_photography).jpg",
+    "options": ["Karim Benzema", "Robert Lewandowski", "Luis Suárez", "Harry Kane"]
+  },
+  {
+    "id": 11,
+    "name": "Harry Kane",
+    "image": "kane.jpg",
+    "wiki_filename": "Harry_Kane_2021.jpg",
+    "options": ["Harry Kane", "Wayne Rooney", "Jamie Vardy", "Raheem Sterling"]
+  },
+  {
+    "id": 12,
+    "name": "Virgil van Dijk",
+    "image": "vandijk.jpg",
+    "wiki_filename": "Virgil_van_Dijk_2019.jpg",
+    "options": ["Matthijs de Ligt", "Virgil van Dijk", "Ruben Dias", "Sergio Ramos"]
+  },
+  {
+    "id": 13,
+    "name": "Luka Modrić",
+    "image": "modric.jpg",
+    "wiki_filename": "Luka_Modric_2022.jpg",
+    "options": ["Ivan Rakitić", "Toni Kroos", "Luka Modrić", "Mateo Kovačić"]
+  },
+  {
+    "id": 14,
+    "name": "Son Heung-min",
+    "image": "son.jpg",
+    "wiki_filename": "Son_Heung-min_2022.jpg",
+    "options": ["Park Ji-sung", "Takumi Minamino", "Kaoru Mitoma", "Son Heung-min"]
+  },
+  {
+    "id": 15,
+    "name": "Antoine Griezmann",
+    "image": "griezmann.jpg",
+    "wiki_filename": "Antoine_Griezmann_2018.jpg",
+    "options": ["Olivier Giroud", "Antoine Griezmann", "Paul Pogba", "Karim Benzema"]
+  }
+]

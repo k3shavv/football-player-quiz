@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Player Quiz</title>
+
+  <!--
+    Flask's url_for() is used to safely build paths to static files.
+    It generates the correct URL regardless of where you deploy the app.
+    is Jinja2 template syntax — Python values rendered into HTML.
+  -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- Score tracker -->
+    <div class="score-bar">
+      <span>✅ <strong id="score">0</strong></span>
+      <span class="title-text">Who's That Player?</span>
+      <span>🎯 <strong id="round">1</strong></span>
+    </div>
+
+    <!-- Player image -->
+    <div class="image-wrapper">
+      <!--
+        The src starts empty. JavaScript will set it to
+        /static/images/<filename> after fetching the API.
+      -->
+      <img id="player-img" src="" alt="Football Player" />
+      <div class="image-overlay"></div>
+    </div>
+
+    <!-- Question text -->
+    <p class="question">Who is this player?</p>
+
+    <!-- 4 answer buttons — JS populates their text -->
+    <div class="options-grid" id="options-grid">
+      <button class="option-btn" onclick="checkAnswer(this)"></button>
+      <button class="option-btn" onclick="checkAnswer(this)"></button>
+      <button class="option-btn" onclick="checkAnswer(this)"></button>
+      <button class="option-btn" onclick="checkAnswer(this)"></button>
+    </div>
+
+    <!-- Result message shown after a guess -->
+    <div class="result" id="result"></div>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
